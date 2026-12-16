@@ -69,22 +69,6 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池 - 2026-12-16 实测更新）
-    "upfile.live:443",                  # HK 33ms
-    "spring.io:443",                    # HK 33ms
-    "www.udacity.com:443",              # HK 34ms
-    "www.akasantech.com:443",           # HK 36ms
-    "wsrv.nl:443",                      # HK 38ms
-    "login.rockwellautomation.com:443", # HK 38ms
-    "emos.prlo.de:443",                 # HK 38ms
-    "stores.staples.com:443",           # HK 39ms
-    "www.vmware.com:443",               # HK 39ms
-    "sharray.net:443",                  # HK 41ms
-    "linear.app:443",                   # HK 46ms
-    "icook.hk:443",                     # HK 53ms
-    "guide.for.edu.sg:443",             # HK 73ms
-    "s.ee:443",                         # US 181ms
-    "unpkg.com:443",                    # US 187ms
-    "www.jsdelivr.com:443",             # US 224ms
     "mfa.gov.ua:443",
     "saas.sin.fan:443",
     "store.ubi.com:443",

@@ -72,7 +72,6 @@ DEFAULT_EDGE_HOSTS = [
     "upfile.live:443",                  # HK 33ms
     "spring.io:443",                    # HK 33ms
     "www.udacity.com:443",              # HK 34ms
-    "store.ubi.com:443",                # HK 35ms (原池保留)
     "www.akasantech.com:443",           # HK 36ms
     "wsrv.nl:443",                      # HK 38ms
     "login.rockwellautomation.com:443", # HK 38ms
@@ -85,10 +84,27 @@ DEFAULT_EDGE_HOSTS = [
     "guide.for.edu.sg:443",             # HK 73ms
     "s.ee:443",                         # US 181ms
     "unpkg.com:443",                    # US 187ms
-    "mfa.gov.ua:443",                   # US 205ms (原池保留)
-    "icook.tw:443",                     # US 208ms (原池保留)
     "www.jsdelivr.com:443",             # US 224ms
-    "saas.sin.fan:443",                 # GB 228ms (原池保留)
+    "mfa.gov.ua:443",
+    "saas.sin.fan:443",
+    "store.ubi.com:443",
+    "openai.com:443",
+    "cf.0sm.com:443",
+    "www.shopify.com:443",
+    "cf.877774.xyz:443",
+    "cdns.doon.eu.org:443",
+    "cdn.664667.xyz:443",
+    "www.nexusmods.com:443",
+    "cf.090227.xyz:443",
+    "cloudflare.182682.xyz:443",
+    "cf.licdn.top:443",
+    "freeyx.cloudflare88.eu.org:443",
+    "bestcf.onecf.eu.org:443",
+    "icook.tw:443",
+    "www.visa.com.sg:443",
+    "www.csgo.com:443",
+    "ip.sb:443",
+    "www.cloudflare-cn.com:443",
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
     "saas.sin.fan:8443",
     "cf.090227.xyz:8443",
